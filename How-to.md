@@ -9,7 +9,7 @@
    ### Code: const DB_NAME = meta.tools.newDB("name")
    ## Callback 1-4
      A callback is where you will enter a function name.
-   ### Code: function name(params1,params2,params3
+   ### Code: function name(params1,params2,params3){ // code here}
 
 
 

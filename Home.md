@@ -1,3 +1,2 @@
-Welcome to the laden-js wiki!
-
-Laden is built by a hard working developer. Laden features never slow servers hosted from your pc! 
+Welcome to MetaJs Wiki,
+This is where you can get help on anything
